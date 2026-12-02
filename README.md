@@ -36,10 +36,10 @@
 
 <div align="center">
 
-[![Télécharger l'appli Android](https://img.shields.io/badge/T%C3%A9l%C3%A9charger-Android%20(APK)-1D4E9E?style=for-the-badge&logo=android&logoColor=white)](https://github.com/Julhid/projet-gps-releases/raw/main/apk/ProjetGPS-0.61.apk)
+[![Télécharger l'appli Android](https://img.shields.io/badge/T%C3%A9l%C3%A9charger-Android%20(APK)-1D4E9E?style=for-the-badge&logo=android&logoColor=white)](https://github.com/Julhid/projet-gps-releases/raw/main/apk/ProjetGPS.apk)
 [![Ouvrir l'appli web](https://img.shields.io/badge/Sans%20installer-appli%20web-FFCD1C?style=for-the-badge&logo=googlechrome&logoColor=black)](https://projet-gps-lab.julhid.workers.dev)
 
-<sub>Version 0.61 · Android 8.0 ou plus · téléphones ARM (32 et 64 bits) · 27 Mo</sub>
+<sub>Version 0.62 · Android 8.0 ou plus · téléphones ARM (32 et 64 bits) · 27 Mo</sub>
 
 </div>
 
@@ -99,7 +99,7 @@ L'appli web fonctionne dans le navigateur de n'importe quel téléphone ou ordin
 
 ## Installation
 
-1. Téléchargez le fichier `ProjetGPS-0.61.apk` avec le bouton ci-dessus.
+1. Téléchargez le fichier `ProjetGPS.apk` avec le bouton ci-dessus.
 2. Ouvrez-le. Android demande d'autoriser l'installation depuis votre navigateur ou votre gestionnaire de fichiers : acceptez pour cette source.
 3. Lancez **Projet GPS**, autorisez la position, puis choisissez votre véhicule.
 

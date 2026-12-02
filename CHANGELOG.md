@@ -1,5 +1,12 @@
 # Nouveautés
 
+## 0.62 — 2 décembre 2026
+
+- **Road-trip sur plusieurs jours** : une arrivée par jour (et une étape facultative), kilomètres et temps de route de chaque jour, tracé coloré sur la carte, « Partir » le jour venu, partage par lien.
+- **Signalements de la communauté** : hauteur, poids ou largeur réels d'un passage. Une valeur plus basse que la carte est prise en compte dans le calcul du gabarit.
+- **Aires** : « Signaler l'aire fermée » ou « Elle est ouverte », bandeau sur la liste, et photos (la position GPS de la photo est retirée avant l'envoi).
+- **Mises à jour** : proposées à chaque ouverture de l'appli (jamais en plein guidage). Les anciennes versions affichent un bandeau de téléchargement.
+
 ## 0.61 — 2 décembre 2026
 
 - **Flèche selon le véhicule** : la position s'affiche en voiture, moto, van, camping-car, caravane ou poids lourd suivant le véhicule choisi.

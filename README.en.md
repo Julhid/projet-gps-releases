@@ -25,10 +25,10 @@
 
 <div align="center">
 
-[![Download the Android app](https://img.shields.io/badge/Download-Android%20(APK)-1D4E9E?style=for-the-badge&logo=android&logoColor=white)](https://github.com/Julhid/projet-gps-releases/raw/main/apk/ProjetGPS-0.61.apk)
+[![Download the Android app](https://img.shields.io/badge/Download-Android%20(APK)-1D4E9E?style=for-the-badge&logo=android&logoColor=white)](https://github.com/Julhid/projet-gps-releases/raw/main/apk/ProjetGPS.apk)
 [![Open the web app](https://img.shields.io/badge/No%20install-web%20app-FFCD1C?style=for-the-badge&logo=googlechrome&logoColor=black)](https://projet-gps-lab.julhid.workers.dev)
 
-<sub>Version 0.61 · Android 8.0 or later · ARM phones (32 and 64-bit) · 27 MB</sub>
+<sub>Version 0.62 · Android 8.0 or later · ARM phones (32 and 64-bit) · 27 MB</sub>
 
 </div>
 
@@ -87,7 +87,7 @@ When it opens, the app asks what you are driving and only shows what matters for
 
 ## Installation
 
-1. Download `ProjetGPS-0.61.apk` with the button above.
+1. Download `ProjetGPS.apk` with the button above.
 2. Open it. Android asks you to allow installs from your browser or file manager: allow it for that source.
 3. Start **Projet GPS**, allow location, then pick your vehicle.
 
