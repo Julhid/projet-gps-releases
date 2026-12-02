@@ -1,0 +1,9 @@
+{
+  "versionCode": 61,
+  "versionName": "0.61",
+  "notes": "Flèche selon le véhicule, avis sur les aires camping-car, itinéraire partagé par lien, compagnies de ferry, raccourcis et widget, alertes sur Android Auto.",
+  "apk": "https://raw.githubusercontent.com/Julhid/projet-gps-releases/main/apk/ProjetGPS-0.61.apk",
+  "sha256": "e11e30e8af2b9d8ef6870dfb762a17e70daf984f78dc71c0a913e69111467340",
+  "revoked": [],
+  "banned": []
+}
