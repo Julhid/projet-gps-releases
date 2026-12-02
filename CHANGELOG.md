@@ -1,5 +1,15 @@
 # Nouveautés
 
+## 0.65 — 2 décembre 2026
+
+- **projetgps.app** : l'appli et le site ont leur propre adresse.
+- **Mon compte** sur ordinateur : véhicules, trajets préparés, road-trips, adresses, carnet, réglages, abonnement, exports CSV et PDF.
+- **Garage partagé** : le même garage et le même carnet pour toute la famille ou l'équipe.
+- **E-mails** : rappels d'entretien et alerte « Partez maintenant » pour un trajet préparé avec heure d'arrivée.
+- **GPX** : importer une trace, exporter l'itinéraire (dossier Téléchargements sur Android).
+- **Électrique** : plan de recharge sur le trajet. **Balade en boucle** voiture et moto. **Poids lourds** : temps de conduite européens. **Partage des frais** entre passagers.
+- **Paiement en ligne** et **parrainage** (30 jours offerts au filleul, un mois au parrain). La formule « Camping-car » devient « Gabarit ».
+
 ## 0.62 — 2 décembre 2026
 
 - **Road-trip sur plusieurs jours** : une arrivée par jour (et une étape facultative), kilomètres et temps de route de chaque jour, tracé coloré sur la carte, « Partir » le jour venu, partage par lien.

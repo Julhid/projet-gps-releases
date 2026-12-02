@@ -9,10 +9,10 @@
 [![Version](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2FJulhid%2Fprojet-gps-releases%2Fmain%2Flatest.json&query=%24.versionName&label=version&color=1D4E9E)](#téléchargement)
 [![Android 8.0+](https://img.shields.io/badge/Android-8.0%2B-3DDC84?logo=android&logoColor=white)](#installation)
 [![Android Auto](https://img.shields.io/badge/Android%20Auto-compatible-1D4E9E?logo=androidauto&logoColor=white)](#android-auto)
-[![Appli web](https://img.shields.io/badge/appli%20web-ouvrir-FFCD1C?logo=googlechrome&logoColor=black)](https://projet-gps-lab.julhid.workers.dev)
+[![Appli web](https://img.shields.io/badge/appli%20web-ouvrir-FFCD1C?logo=googlechrome&logoColor=black)](https://projetgps.app)
 [![Bêta](https://img.shields.io/badge/statut-b%C3%AAta-orange)](#à-savoir-avant-de-rouler)
 
-[**Télécharger**](#téléchargement) · [🌐 Présentation](https://projet-gps-lab.julhid.workers.dev/decouvrir) · [Nouveautés](CHANGELOG.md) · [Signaler un problème](https://github.com/Julhid/projet-gps-releases/issues/new)
+[**Télécharger**](#téléchargement) · [🌐 Présentation](https://projetgps.app/decouvrir) · [Nouveautés](CHANGELOG.md) · [Signaler un problème](https://github.com/Julhid/projet-gps-releases/issues/new)
 
 <img src="docs/screenshots/sur-la-route.jpg" width="260" alt="Projet GPS : trajet prêt pour un camping-car, relief et carburant">
 
@@ -37,7 +37,7 @@
 <div align="center">
 
 [![Télécharger l'appli Android](https://img.shields.io/badge/T%C3%A9l%C3%A9charger-Android%20(APK)-1D4E9E?style=for-the-badge&logo=android&logoColor=white)](https://github.com/Julhid/projet-gps-releases/raw/main/apk/ProjetGPS.apk)
-[![Ouvrir l'appli web](https://img.shields.io/badge/Sans%20installer-appli%20web-FFCD1C?style=for-the-badge&logo=googlechrome&logoColor=black)](https://projet-gps-lab.julhid.workers.dev)
+[![Ouvrir l'appli web](https://img.shields.io/badge/Sans%20installer-appli%20web-FFCD1C?style=for-the-badge&logo=googlechrome&logoColor=black)](https://projetgps.app)
 
 <sub>Version 0.65 · Android 8.0 ou plus · téléphones ARM (32 et 64 bits) · 27 Mo</sub>
 
@@ -131,7 +131,7 @@ Branchez le téléphone, lancez un trajet sur le téléphone : le guidage s'affi
 - Pas de publicité, pas de revente de données, pas de compte obligatoire.
 - Garage, carnet, favoris et réglages restent sur l'appareil, sauf si vous choisissez de les sauvegarder dans un compte.
 - Les services de cartes, d'itinéraire et de météo reçoivent seulement les positions ou adresses nécessaires à leur réponse.
-- Détail complet : [politique de confidentialité](https://projet-gps-lab.julhid.workers.dev/confidentialite.html).
+- Détail complet : [politique de confidentialité](https://projetgps.app/confidentialite.html).
 
 ## Questions fréquentes
 
