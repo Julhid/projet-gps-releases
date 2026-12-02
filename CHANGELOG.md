@@ -1,5 +1,11 @@
 # Nouveautés
 
+## 0.77 — 2 décembre 2026
+
+- **Note de frais en PDF** : le PDF du mois (indemnités kilométriques et autres frais) est enregistré dans Téléchargements/Projet GPS et proposé au partage (e-mail, messagerie…).
+- **Entretien au kilomètre** : notification quand la vidange ou les pneus arrivent à moins de 500 km, d'après le compteur estimé.
+- Côté appli web (déjà en ligne) : consommation réelle mesurée de plein en plein avec alerte si elle dérive, calendrier des jours verts, orange, rouges et noirs dans « Quand partir ? », indemnités kilométriques créées toutes seules à chaque trajet professionnel au barème fiscal 2026.
+
 ## 0.76 — 2 décembre 2026
 
 - **Widget « Trajet du matin »** : votre prochain trajet régulier sur l'écran d'accueil ; dans les 3 heures avant le départ, le temps de route avec le trafic prévu et l'heure à laquelle partir.

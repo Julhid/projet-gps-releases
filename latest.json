@@ -1,9 +1,9 @@
 {
-  "versionCode": 76,
-  "versionName": "0.76",
-  "notes": "Nouveau widget « Trajet du matin », notification quand le carburant baisse près de chez vous, et partage de votre année sur la route.",
-  "apk": "https://raw.githubusercontent.com/Julhid/projet-gps-releases/main/apk/ProjetGPS-0.76.apk",
-  "sha256": "7980151dbfabab2c04d4ccf5c2e9eb47bac636ae2cf868aed2df890dd2a43e7f",
+  "versionCode": 77,
+  "versionName": "0.77",
+  "notes": "Note de frais du mois en PDF, prête à envoyer, et rappel d'entretien au bon kilomètre.",
+  "apk": "https://raw.githubusercontent.com/Julhid/projet-gps-releases/main/apk/ProjetGPS-0.77.apk",
+  "sha256": "320f6c68aa558ddff81caf73381ef8be18274967882186bc39981f6311d95fbf",
   "revoked": [],
   "banned": []
 }
