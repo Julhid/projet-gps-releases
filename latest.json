@@ -1,9 +1,9 @@
 {
-  "versionCode": 73,
-  "versionName": "0.73",
-  "notes": "L'appli passe à l'adresse projetgps.app (vos réglages sont repris automatiquement). Corrige la proposition de mise à jour qui revenait alors que l'appli était à jour.",
-  "apk": "https://raw.githubusercontent.com/Julhid/projet-gps-releases/main/apk/ProjetGPS-0.73.apk",
-  "sha256": "0a33bde39fa3c416c7ddec3d97db0cd1034c7f3ec53a29ed9cf0b4410be9923e",
+  "versionCode": 75,
+  "versionName": "0.75",
+  "notes": "Trajets réguliers : l'appli vérifie la circulation 40 minutes avant votre départ habituel et vous prévient s'il faut partir plus tôt. Plus le bilan de chaque trajet, le carburant pendant la route et les zones hors connexion.",
+  "apk": "https://raw.githubusercontent.com/Julhid/projet-gps-releases/main/apk/ProjetGPS-0.75.apk",
+  "sha256": "c55123bb2944d6efda4ea5697dddf4ae61bb819fc973d4f0358b7287b73486eb",
   "revoked": [],
   "banned": []
 }

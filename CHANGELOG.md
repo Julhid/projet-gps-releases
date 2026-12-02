@@ -1,5 +1,11 @@
 # Nouveautés
 
+## 0.75 — 2 décembre 2026
+
+- **Trajets réguliers** : Maison → Travail et les autres trajets faits souvent sont repérés tout seuls. 40 minutes avant votre départ habituel, le téléphone vérifie la circulation et vous prévient s'il faut partir plus tôt (notification, même appli fermée).
+- **Mes adresses** : Maison, Travail et vos autres lieux se règlent en un seul endroit ; appui long sur les raccourcis Maison et Travail pour les changer.
+- Côté appli web (déjà en ligne) : carburant pendant la route (plein conseillé rappelé à l'approche, détour proposé vers une station moins chère), bilan de chaque trajet et cumul du mois, zones hors connexion (carte, stations, aires et gabarits sans réseau).
+
 ## 0.73 — 2 décembre 2026
 
 - **Adresse projetgps.app** : l'appli Android charge désormais projetgps.app. Au premier lancement, vos réglages, votre garage et vos favoris sont repris automatiquement depuis l'ancienne adresse. Si vous utilisez un compte, reconnectez-vous une fois.
