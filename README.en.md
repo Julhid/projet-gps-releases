@@ -28,7 +28,7 @@
 [![Download the Android app](https://img.shields.io/badge/Download-Android%20(APK)-1D4E9E?style=for-the-badge&logo=android&logoColor=white)](https://projetgps.app/telecharger/ProjetGPS.apk)
 [![Open the web app](https://img.shields.io/badge/No%20install-web%20app-FFCD1C?style=for-the-badge&logo=googlechrome&logoColor=black)](https://projetgps.app/app)
 
-<sub>Version 0.62 · Android 8.0 or later · ARM phones (32 and 64-bit) · 27 MB</sub>
+<sub>Version 0.73 · Android 8.0 or later · ARM phones (32 and 64-bit) · 27 MB</sub>
 
 </div>
 
