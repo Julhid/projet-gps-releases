@@ -1,5 +1,11 @@
 # Nouveautés
 
+## 0.78 — 2 décembre 2026
+
+- **Note de frais du mois** : le 1er du mois, une notification vous propose la note du mois écoulé ; un toucher l'ouvre pour la vérifier et l'envoyer à votre comptable ou employeur.
+- **Départ chargé** : la veille à 18 h d'un jour rouge ou noir où un trajet régulier ou préparé est prévu, les heures à éviter (et un jour plus calme pour un trajet préparé).
+- Côté appli web (déjà en ligne) : compteur kilométrique lu sur une photo du tableau de bord, coût réel au kilomètre dans le carnet comparé au barème fiscal, envoi de la note de frais en PDF par e-mail après confirmation.
+
 ## 0.77 — 2 décembre 2026
 
 - **Note de frais en PDF** : le PDF du mois (indemnités kilométriques et autres frais) est enregistré dans Téléchargements/Projet GPS et proposé au partage (e-mail, messagerie…).

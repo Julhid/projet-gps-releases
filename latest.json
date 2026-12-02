@@ -1,9 +1,9 @@
 {
-  "versionCode": 77,
-  "versionName": "0.77",
-  "notes": "Note de frais du mois en PDF, prête à envoyer, et rappel d'entretien au bon kilomètre.",
-  "apk": "https://raw.githubusercontent.com/Julhid/projet-gps-releases/main/apk/ProjetGPS-0.77.apk",
-  "sha256": "320f6c68aa558ddff81caf73381ef8be18274967882186bc39981f6311d95fbf",
+  "versionCode": 78,
+  "versionName": "0.78",
+  "notes": "Rappel le 1er du mois pour envoyer votre note de frais, et alerte la veille d'un jour rouge ou noir sur vos trajets.",
+  "apk": "https://raw.githubusercontent.com/Julhid/projet-gps-releases/main/apk/ProjetGPS-0.78.apk",
+  "sha256": "8ba833ab6ac05a1ca9498f8317b001d6cac418c15c5a4921bf6e49952775f47a",
   "revoked": [],
   "banned": []
 }
