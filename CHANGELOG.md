@@ -1,5 +1,11 @@
 # Nouveautés
 
+## 0.73 — 2 décembre 2026
+
+- **Adresse projetgps.app** : l'appli Android charge désormais projetgps.app. Au premier lancement, vos réglages, votre garage et vos favoris sont repris automatiquement depuis l'ancienne adresse. Si vous utilisez un compte, reconnectez-vous une fois.
+- **Mises à jour** : la proposition de mise à jour ne revient plus quand l'appli est déjà à jour. Le fichier de mise à jour est téléchargé depuis projetgps.app.
+- Côté appli web (déjà en ligne) : péages estimés selon le véhicule, réduction télépéage, vrai trajet sans péage, « Quand partir ? » avec le trafic prévu, parkings adaptés au gabarit, meilleur plein et bornes de recharge sur le trajet, prix des aires.
+
 ## 0.66 — 2 décembre 2026
 
 - **Notifications** : « Départ dans 15 minutes » puis « Partez maintenant » pour les trajets préparés avec heure d'arrivée ; rappels d'entretien 3 jours avant et le jour même. Ils fonctionnent appli fermée et après un redémarrage.

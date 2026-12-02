@@ -1,9 +1,9 @@
 {
-  "versionCode": 66,
-  "versionName": "0.66",
-  "notes": "Notifications « Départ dans 15 minutes » et « Partez maintenant » pour vos trajets préparés, rappels d'entretien, et nouveau widget « Prochain trajet » pour l'écran d'accueil.",
-  "apk": "https://raw.githubusercontent.com/Julhid/projet-gps-releases/main/apk/ProjetGPS-0.66.apk",
-  "sha256": "d8fc24ce6eec1cdd568f5510be9f96412b48faa50680ca82293eb117ec7156d6",
+  "versionCode": 73,
+  "versionName": "0.73",
+  "notes": "L'appli passe à l'adresse projetgps.app (vos réglages sont repris automatiquement). Corrige la proposition de mise à jour qui revenait alors que l'appli était à jour.",
+  "apk": "https://raw.githubusercontent.com/Julhid/projet-gps-releases/main/apk/ProjetGPS-0.73.apk",
+  "sha256": "0a33bde39fa3c416c7ddec3d97db0cd1034c7f3ec53a29ed9cf0b4410be9923e",
   "revoked": [],
   "banned": []
 }

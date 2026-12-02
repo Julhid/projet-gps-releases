@@ -9,10 +9,10 @@
 [![Version](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2FJulhid%2Fprojet-gps-releases%2Fmain%2Flatest.json&query=%24.versionName&label=version&color=1D4E9E)](#download)
 [![Android 8.0+](https://img.shields.io/badge/Android-8.0%2B-3DDC84?logo=android&logoColor=white)](#installation)
 [![Android Auto](https://img.shields.io/badge/Android%20Auto-compatible-1D4E9E?logo=androidauto&logoColor=white)](#android-auto)
-[![Web app](https://img.shields.io/badge/web%20app-open-FFCD1C?logo=googlechrome&logoColor=black)](https://projet-gps-lab.julhid.workers.dev)
+[![Web app](https://img.shields.io/badge/web%20app-open-FFCD1C?logo=googlechrome&logoColor=black)](https://projetgps.app/app)
 [![Beta](https://img.shields.io/badge/status-beta-orange)](#before-you-drive)
 
-[**Download**](#download) · [🌐 Overview](https://projet-gps-lab.julhid.workers.dev/decouvrir) · [Changelog (FR)](CHANGELOG.md) · [Report a problem](https://github.com/Julhid/projet-gps-releases/issues/new)
+[**Download**](#download) · [🌐 Overview](https://projetgps.app) · [Changelog (FR)](CHANGELOG.md) · [Report a problem](https://github.com/Julhid/projet-gps-releases/issues/new)
 
 <img src="docs/screenshots/sur-la-route.jpg" width="260" alt="Projet GPS: a motorhome route with elevation and fuel">
 
@@ -25,8 +25,8 @@
 
 <div align="center">
 
-[![Download the Android app](https://img.shields.io/badge/Download-Android%20(APK)-1D4E9E?style=for-the-badge&logo=android&logoColor=white)](https://github.com/Julhid/projet-gps-releases/raw/main/apk/ProjetGPS.apk)
-[![Open the web app](https://img.shields.io/badge/No%20install-web%20app-FFCD1C?style=for-the-badge&logo=googlechrome&logoColor=black)](https://projet-gps-lab.julhid.workers.dev)
+[![Download the Android app](https://img.shields.io/badge/Download-Android%20(APK)-1D4E9E?style=for-the-badge&logo=android&logoColor=white)](https://projetgps.app/telecharger/ProjetGPS.apk)
+[![Open the web app](https://img.shields.io/badge/No%20install-web%20app-FFCD1C?style=for-the-badge&logo=googlechrome&logoColor=black)](https://projetgps.app/app)
 
 <sub>Version 0.62 · Android 8.0 or later · ARM phones (32 and 64-bit) · 27 MB</sub>
 
@@ -109,7 +109,7 @@ Plug in the phone and start a trip on it: guidance shows on the car screen with 
 
 ## Privacy
 
-No ads, no data resale, no mandatory account. Your garage, logbook, favourites and settings stay on the device unless you choose to back them up to an account. Map, routing and weather services only receive the positions or addresses they need. Full details (French): [privacy policy](https://projet-gps-lab.julhid.workers.dev/confidentialite.html).
+No ads, no data resale, no mandatory account. Your garage, logbook, favourites and settings stay on the device unless you choose to back them up to an account. Map, routing and weather services only receive the positions or addresses they need. Full details (French): [privacy policy](https://projetgps.app/app/confidentialite.html).
 
 ## What's in this repository
 
