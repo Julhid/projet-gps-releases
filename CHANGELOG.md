@@ -1,5 +1,11 @@
 # Nouveautés
 
+## 0.82 — 2 décembre 2026
+
+- **Mise en page** : l'appli ne compte plus deux fois la place de la barre d'état ; les boutons retrouvent leur position, sans se chevaucher en paysage.
+- **Texte** : l'appli garde ses propres tailles de texte, déjà grandes pour la conduite, au lieu de suivre la taille de police agrandie du téléphone (chiffres superposés, distance coupée).
+- Côté appli web (déjà en ligne) : « Inverser » fonctionne aussi depuis « Ma position » et ne passe plus par-dessus le micro ; en paysage, le panneau de direction s'affiche en entier avec les voies.
+
 ## 0.78 — 2 décembre 2026
 
 - **Note de frais du mois** : le 1er du mois, une notification vous propose la note du mois écoulé ; un toucher l'ouvre pour la vérifier et l'envoyer à votre comptable ou employeur.

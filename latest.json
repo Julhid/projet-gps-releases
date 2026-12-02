@@ -1,9 +1,9 @@
 {
-  "versionCode": 78,
-  "versionName": "0.78",
-  "notes": "Rappel le 1er du mois pour envoyer votre note de frais, et alerte la veille d'un jour rouge ou noir sur vos trajets.",
-  "apk": "https://raw.githubusercontent.com/Julhid/projet-gps-releases/main/apk/ProjetGPS-0.78.apk",
-  "sha256": "8ba833ab6ac05a1ca9498f8317b001d6cac418c15c5a4921bf6e49952775f47a",
+  "versionCode": 82,
+  "versionName": "0.82",
+  "notes": "Mise en page corrigée dans l'appli : boutons à leur place, guidage lisible en paysage, et « Inverser » fonctionne depuis votre position.",
+  "apk": "https://raw.githubusercontent.com/Julhid/projet-gps-releases/main/apk/ProjetGPS-0.82.apk",
+  "sha256": "ede4ceea60823ace08dfa847ee70da555a38d765f3575382e450fc569dbcf045",
   "revoked": [],
   "banned": []
 }
