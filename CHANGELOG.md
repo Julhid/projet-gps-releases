@@ -1,5 +1,12 @@
 # Nouveautés
 
+## 0.76 — 2 décembre 2026
+
+- **Widget « Trajet du matin »** : votre prochain trajet régulier sur l'écran d'accueil ; dans les 3 heures avant le départ, le temps de route avec le trafic prévu et l'heure à laquelle partir.
+- **Veille des prix** : une notification par jour au plus quand le carburant baisse nettement autour de Maison, Travail ou des lieux choisis, ou passe sous votre seuil.
+- **Votre année sur la route** : l'image du récapitulatif se partage directement (elle est aussi enregistrée dans Images/Projet GPS).
+- Côté appli web (déjà en ligne) : ticket de carburant en photo (carnet et bilan remplis tout seuls), veille des prix sur l'accueil, récapitulatif annuel.
+
 ## 0.75 — 2 décembre 2026
 
 - **Trajets réguliers** : Maison → Travail et les autres trajets faits souvent sont repérés tout seuls. 40 minutes avant votre départ habituel, le téléphone vérifie la circulation et vous prévient s'il faut partir plus tôt (notification, même appli fermée).

@@ -1,9 +1,9 @@
 {
-  "versionCode": 75,
-  "versionName": "0.75",
-  "notes": "Trajets réguliers : l'appli vérifie la circulation 40 minutes avant votre départ habituel et vous prévient s'il faut partir plus tôt. Plus le bilan de chaque trajet, le carburant pendant la route et les zones hors connexion.",
-  "apk": "https://raw.githubusercontent.com/Julhid/projet-gps-releases/main/apk/ProjetGPS-0.75.apk",
-  "sha256": "c55123bb2944d6efda4ea5697dddf4ae61bb819fc973d4f0358b7287b73486eb",
+  "versionCode": 76,
+  "versionName": "0.76",
+  "notes": "Nouveau widget « Trajet du matin », notification quand le carburant baisse près de chez vous, et partage de votre année sur la route.",
+  "apk": "https://raw.githubusercontent.com/Julhid/projet-gps-releases/main/apk/ProjetGPS-0.76.apk",
+  "sha256": "7980151dbfabab2c04d4ccf5c2e9eb47bac636ae2cf868aed2df890dd2a43e7f",
   "revoked": [],
   "banned": []
 }
