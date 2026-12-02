@@ -1,9 +1,9 @@
 {
-  "versionCode": 65,
-  "versionName": "0.65",
-  "notes": "Export de l'itinéraire en GPX (dossier Téléchargements), import de traces GPX, trajets préparés avec heure d'arrivée. Côté site : espace Mon compte, garage partagé, e-mails de rappel et paiement en ligne.",
-  "apk": "https://raw.githubusercontent.com/Julhid/projet-gps-releases/main/apk/ProjetGPS-0.65.apk",
-  "sha256": "0bb711345f273d5c238e297f4017933ba820033ca25c7699e5cf6a467dca6408",
+  "versionCode": 66,
+  "versionName": "0.66",
+  "notes": "Notifications « Départ dans 15 minutes » et « Partez maintenant » pour vos trajets préparés, rappels d'entretien, et nouveau widget « Prochain trajet » pour l'écran d'accueil.",
+  "apk": "https://raw.githubusercontent.com/Julhid/projet-gps-releases/main/apk/ProjetGPS-0.66.apk",
+  "sha256": "d8fc24ce6eec1cdd568f5510be9f96412b48faa50680ca82293eb117ec7156d6",
   "revoked": [],
   "banned": []
 }

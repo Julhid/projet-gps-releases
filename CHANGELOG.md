@@ -1,5 +1,11 @@
 # Nouveautés
 
+## 0.66 — 2 décembre 2026
+
+- **Notifications** : « Départ dans 15 minutes » puis « Partez maintenant » pour les trajets préparés avec heure d'arrivée ; rappels d'entretien 3 jours avant et le jour même. Ils fonctionnent appli fermée et après un redémarrage.
+- **Widget « Prochain trajet »** : le trajet du jour et l'heure de départ sur l'écran d'accueil ; un toucher lance l'itinéraire.
+- **projetgps.app** : le site de présentation à la racine, l'appli sur projetgps.app/app.
+
 ## 0.65 — 2 décembre 2026
 
 - **projetgps.app** : l'appli et le site ont leur propre adresse.
