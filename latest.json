@@ -1,9 +1,9 @@
 {
-  "versionCode": 62,
-  "versionName": "0.62",
-  "notes": "Road-trip sur plusieurs jours, signalement de la hauteur réelle des ponts, aires fermées et photos d'aires. La mise à jour est désormais proposée à chaque ouverture.",
-  "apk": "https://raw.githubusercontent.com/Julhid/projet-gps-releases/main/apk/ProjetGPS-0.62.apk",
-  "sha256": "f799a0d301e926250691ae12537e362382ea0c3e74bb72ff60a278fc056031ef",
+  "versionCode": 65,
+  "versionName": "0.65",
+  "notes": "Export de l'itinéraire en GPX (dossier Téléchargements), import de traces GPX, trajets préparés avec heure d'arrivée. Côté site : espace Mon compte, garage partagé, e-mails de rappel et paiement en ligne.",
+  "apk": "https://raw.githubusercontent.com/Julhid/projet-gps-releases/main/apk/ProjetGPS-0.65.apk",
+  "sha256": "0bb711345f273d5c238e297f4017933ba820033ca25c7699e5cf6a467dca6408",
   "revoked": [],
   "banned": []
 }
