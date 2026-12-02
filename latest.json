@@ -1,9 +1,9 @@
 {
-  "versionCode": 82,
-  "versionName": "0.82",
-  "notes": "Mise en page corrigée dans l'appli : boutons à leur place, guidage lisible en paysage, et « Inverser » fonctionne depuis votre position.",
-  "apk": "https://raw.githubusercontent.com/Julhid/projet-gps-releases/main/apk/ProjetGPS-0.82.apk",
-  "sha256": "ede4ceea60823ace08dfa847ee70da555a38d765f3575382e450fc569dbcf045",
+  "versionCode": 85,
+  "versionName": "0.85",
+  "notes": "Android Auto : choisissez votre destination depuis l'écran de la voiture, carte plus fluide. Guidage façon Waze, noms de rue annoncés, position tenue dans les tunnels.",
+  "apk": "https://raw.githubusercontent.com/Julhid/projet-gps-releases/main/apk/ProjetGPS-0.85.apk",
+  "sha256": "d075d376cc02484d08068eaa1a3cacb1df56f69ce7431763bdcdc4a52ec6d846",
   "revoked": [],
   "banned": []
 }

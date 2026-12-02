@@ -1,5 +1,14 @@
 # Nouveautés
 
+## 0.85 — 2 décembre 2026
+
+- **Android Auto** : choisissez la destination depuis l'écran de la voiture (favoris, derniers trajets ou recherche) ; le guidage démarre sans toucher le téléphone. La carte de la voiture défile de façon fluide.
+- Côté appli web (déjà en ligne) :
+  - **Conduite façon Waze** : voiture fluide, zoom selon la vitesse et avant chaque manœuvre, rues annoncées par leur nom (« tournez à droite, rue Marceau »).
+  - **Ronds-points et limitations** tirés de sources fiables (IGN et OpenStreetMap), numéro de sortie annoncé.
+  - **Tunnels** : la position continue d'avancer sans GPS ; **recalcul** deux fois plus rapide après une sortie manquée.
+  - **Bien démarrer** au premier lancement, **économie de batterie**, envoi des erreurs et des trajets pour analyse (options, désactivées par défaut).
+
 ## 0.82 — 2 décembre 2026
 
 - **Mise en page** : l'appli ne compte plus deux fois la place de la barre d'état ; les boutons retrouvent leur position, sans se chevaucher en paysage.
