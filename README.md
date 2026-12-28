@@ -159,5 +159,6 @@ Pas d'appli iOS pour l'instant : utilisez l'appli web dans Safari, puis « Sur l
 Le code source de l'application n'est pas publié dans ce dépôt.
 
 <div align="center">
+<sub>Projet GPS est une application <a href="https://julhid.dev/">Julhid Software</a>.</sub><br>
 <sub>Cartes © OpenStreetMap contributors · OpenFreeMap · IGN Géoplateforme · openrouteservice</sub>
 </div>

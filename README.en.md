@@ -123,5 +123,6 @@ No ads, no data resale, no mandatory account. Your garage, logbook, favourites a
 The application source code is not published here.
 
 <div align="center">
+<sub>Projet GPS is an app by <a href="https://julhid.dev/">Julhid Software</a>.</sub><br>
 <sub>Maps © OpenStreetMap contributors · OpenFreeMap · IGN Géoplateforme · openrouteservice</sub>
 </div>
